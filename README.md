@@ -10,11 +10,19 @@ Nosso foco é proporcionar uma experiência divertida e fiel ao jogo original, p
 
 ## 📢 Sobre este Repositório
 
-Este espaço no GitHub foi criado para centralizar a comunicação com a nossa comunidade. Utilize este repositório para:
+Este espaço no GitHub foi criado para centralizar a comunicação com a nossa comunidade. Organizamos o feedback da seguinte forma:
 
-*   🐛 **Reportar Bugs:** Encontrou algum erro ou algo que não está funcionando como deveria durante a partida? Abra uma *Issue* detalhando o problema.
-*   ❓ **Tirar Dúvidas:** Tem perguntas sobre as regras implementadas ou sobre o funcionamento da plataforma? Sinta-se à vontade para perguntar.
-*   💡 **Enviar Sugestões:** Ideias para melhorar a interface ou a experiência de jogo são sempre bem-vindas.
+### 🐛 Issues (Apenas Problemas)
+Utilize a aba **Issues** exclusivamente para reportar erros técnicos e bugs:
+*   O jogo travou?
+*   Uma carta não funcionou como deveria?
+*   Encontrou algum erro visual ou de conexão?
+
+### 💬 Discussions (Dúvidas e Sugestões)
+Utilize a aba **Discussions** para interação geral:
+*   ❓ **Dúvidas:** Perguntas sobre as regras ou como jogar.
+*   💡 **Sugestões:** Tem ideias para melhorar a plataforma? Compartilhe conosco!
+*   🗣️ **Comunidade:** Converse com outros jogadores.
 
 ---
 
